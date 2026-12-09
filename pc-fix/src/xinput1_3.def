@@ -1,0 +1,9 @@
+LIBRARY xinput1_3
+EXPORTS
+    XInputGetState = FS_XInputGetState @2
+    XInputSetState = FS_XInputSetState @3
+    XInputGetCapabilities = FS_XInputGetCapabilities @4
+    XInputEnable = FS_XInputEnable @5
+    XInputGetDSoundAudioDeviceGuids = FS_XInputGetDSoundAudioDeviceGuids @6
+    XInputGetBatteryInformation = FS_XInputGetBatteryInformation @7
+    XInputGetKeystroke = FS_XInputGetKeystroke @8

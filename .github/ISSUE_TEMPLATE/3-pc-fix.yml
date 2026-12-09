@@ -1,0 +1,75 @@
+name: PC Fix - bug report
+description: Something went wrong with FSFix in the PC game (crash, controller, frame rate, menus, sound...)
+title: "[PC Fix] "
+labels: ["bug", "pc-fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **Please attach the log file** - without it most problems can't be tracked down.
+
+        The log is `fsfix.log`, in the game's folder next to `xinput1_3.dll` and `Prince of Persia.exe`. It holds
+        the latest run, so grab it right after the problem happens.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem, and what you expected to happen instead.
+      placeholder: "With a DualSense connected the game doesn't react to the buttons in the main menu."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen
+      description: The steps that lead to the problem, and whether it happens every time.
+      placeholder: |
+        1. Start the game
+        2. ...
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: FSFix version
+      description: The release you downloaded, for example 1.0.1.
+      placeholder: "1.0.1"
+    validations:
+      required: true
+
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: Windows version, or Linux / Steam Deck with the Wine or Proton version.
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+
+  - type: input
+    id: hardware
+    attributes:
+      label: CPU, GPU and controller
+      placeholder: "Ryzen 7 5800X, RTX 3070, DualSense over USB"
+    validations:
+      required: true
+
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file (fsfix.log)
+      description: Drag and drop `fsfix.log` into this box (or click here and paste it). It is in the game's folder.
+      placeholder: Drop fsfix.log here
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, videos, your fsfix.ini, or anything else that might help.
+    validations:
+      required: false

@@ -1,7 +1,7 @@
-name: Bug report
+name: PC Port - bug report
 description: Something went wrong in the PC version (crash, black screen, graphics, sound, controls...)
-title: "[Bug] "
-labels: ["bug"]
+title: "[PC Port] "
+labels: ["bug", "pc-port"]
 body:
   - type: markdown
     attributes:
@@ -36,8 +36,8 @@ body:
     id: version
     attributes:
       label: Version
-      description: The release you downloaded, for example 1.2.
-      placeholder: "1.2"
+      description: The release you downloaded, for example 1.3.3.
+      placeholder: "1.3.3"
     validations:
       required: true
 

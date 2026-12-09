@@ -17,7 +17,7 @@ The CMake files expect this layout (the names under `tools` matter):
 
 ```
 <project folder>\
-  src\                      <- the contents of this repository's source\ folder
+  src\                      <- the contents of this repository's recomp\source\ folder
   game\                     <- your unpacked game (default.xex, Data360*.forge, ...)
   tools\
     XenonRecomp\            <- https://github.com/hedge-dev/XenonRecomp (built, see below)
@@ -96,16 +96,24 @@ v1.8.2505.1 in `tools\dxc-src` and FFmpeg 8.1.3 in `tools\ffmpeg-src`.
    a signing key `android\fsrecomp.keystore` for you (keep it: updates must be signed with the same key).
    `DEBUGGABLE=1` makes a debuggable build for profiling.
 
+Custom GPU drivers (Settings > GPU driver) need libadrenotools: clone it with its submodule into
+`tools/libadrenotools` (`git clone --recursive https://github.com/bylaws/libadrenotools`); the Android CMake build
+picks it up and the APK script adds its hook libraries. Without it the app builds, and the setting reports that custom
+drivers are not supported.
+
 For development, `files/env.txt` in the app's folder can hold `KEY=VALUE` lines that the game reads as environment
 variables (the `FS_*` switches above).
 
-## Releasing a new version (Windows)
+## Releasing a new version
 
-Versions are 1.0, 1.1, 1.2, ... for changes and fixes, 2.0 for big changes (releases before 1.0 were named by date).
-For every release:
+The PC Port and the Android Port have their own version numbers, changelogs and releases (tags `pc-v<version>` and
+`android-v<version>`). Versions are 1.0, 1.1, 1.2, ... for changes and fixes, 2.0 for big changes. For every release:
 
-1. Add a `## <version> (<date>)` entry with the changes at the top of [CHANGELOG.md](CHANGELOG.md), and update the
-   version line and the "Changelog" section of the README.
-2. Build the program, make the zip in `release/`, and upload. The upload takes the version from the top of
-   CHANGELOG.md (release tag `v<version>`, that entry as the release notes) and stops if that version was already
-   released.
+1. Android only: raise `android:versionName` (the new version) and `android:versionCode` (+1) in
+   `source/android/app/AndroidManifest.xml`.
+2. Add a `## <version> (<date>)` entry with the changes at the top of the port's changelog
+   ([PC](../pc-port/CHANGELOG.md), [Android](../android-port/CHANGELOG.md)), and update the version line and the
+   "Changelog" section of its README.
+3. Build the program, put the zip / APK into `release/pc-port/` or `release/android-port/` of the repository folder,
+   and upload with `upload.bat pc` or `upload.bat android`. The upload takes the version from the top of that
+   changelog (that entry becomes the release notes) and stops if that version was already released.

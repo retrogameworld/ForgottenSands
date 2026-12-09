@@ -1,0 +1,73 @@
+name: Odin Winlator - bug report
+description: Something went wrong in the Odin Winlator app (crash, black screen, graphics, sound, controls, import...)
+title: "[Odin Winlator] "
+labels: ["bug", "odin-winlator"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! The more detail (device, settings, what you saw), the easier it is to track down.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem, and what you expected to happen instead.
+      placeholder: "After choosing the game folder the copy stops at 40% and nothing happens."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen
+      description: The steps that lead to the problem, and whether it happens every time.
+      placeholder: |
+        1. Start the app
+        2. Press Play
+        3. ...
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: The release name, for example 1.0.65.
+      placeholder: "1.0.65"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      description: Make and model, and the Android version.
+      placeholder: "OnePlus 11R, Android 15"
+    validations:
+      required: true
+
+  - type: input
+    id: chip
+    attributes:
+      label: Chipset / GPU
+      placeholder: "Snapdragon 8+ Gen 1 / Adreno 730"
+    validations:
+      required: true
+
+  - type: input
+    id: settings
+    attributes:
+      label: Start screen settings
+      description: GPU driver, Quality, Frame rate - and whether you use a controller or the touch controls.
+      placeholder: "GPU driver Auto, Quality High, touch controls"
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, videos, or anything else that might help.
+    validations:
+      required: false

@@ -17,6 +17,7 @@
 | [FFmpeg](https://ffmpeg.org/) (`avcodec`, `avformat`, `avutil`, `swresample` DLLs) | XMA audio and Bink video decoding | LGPL-3.0 |
 | Microsoft Visual C++ runtime (`msvcp140*.dll`, `vcruntime140*.dll`) | C++ runtime (Windows) | Microsoft Visual C++ redistributable licence |
 | LLVM libc++ (`libc++_shared.so`, from the Android NDK) | C++ runtime (Android) | Apache-2.0 with LLVM exception |
+| [libadrenotools](https://github.com/bylaws/libadrenotools) with [liblinkernsbypass](https://github.com/bylaws/liblinkernsbypass) | loading a custom Vulkan driver chosen by the player (Android) | BSD-2-Clause |
 
 ## FFmpeg
 

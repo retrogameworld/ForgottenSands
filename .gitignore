@@ -1,10 +1,20 @@
-# kept on this PC, never uploaded: the upload tools, the private word list and the release build
-upload.bat
-upload.ps1
-upload_private_words.txt
-release_readme.txt
-release/
+# kept on this PC, never uploaded: the upload tools, the private word list and the release downloads
+/upload.bat
+/upload.ps1
+/upload_private_words.txt
+/release/
+/pc-port/release_readme.txt
 *.iso
 game/
 /user/
 *.log
+*.keystore
+# local build folders of the Odin Winlator app and the PC Fix
+/odin-winlator/out/
+/odin-winlator/android/dec/
+/odin-winlator/android/jar/
+/odin-winlator/android/out_cls/
+/odin-winlator/android/out_dex/
+/pc-fix/build/
+/pc-fix/deps/
+*.obj

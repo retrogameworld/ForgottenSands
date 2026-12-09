@@ -1,0 +1,6 @@
+1 ICON "game.ico"
+101 RCDATA "../art/res/graphic.jpg"
+102 RCDATA "../art/res/language.jpg"
+103 RCDATA "../art/res/detection.jpg"
+104 RCDATA "../art/res/ubilogo.png"
+105 RCDATA "../art/res/gamelogo.png"

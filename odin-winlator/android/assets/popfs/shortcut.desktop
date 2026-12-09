@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Prince of Persia The Forgotten Sands
+Exec=env WINEPREFIX="/data/user/0/@PKG@/files/imagefs/home/xuser/.wine" wine E:\\\\pop\\\\Prince\\ of\\ Persia.exe
+Type=Application
+StartupNotify=true
+Path=/data/user/0/@PKG@/files/imagefs/home/xuser/.wine/dosdevices/e:/pop
+Icon=
+StartupWMClass=prince of persia.exe
+
+[Extra Data]
+container_id=1

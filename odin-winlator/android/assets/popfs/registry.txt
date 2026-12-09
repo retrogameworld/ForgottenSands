@@ -1,0 +1,29 @@
+
+[Software\\Ubisoft\\Prince of Persia - The Forgotten Sands\\1.0\\Engine] 1795337281
+#time=1dd7a5e2e349348
+"AlternateVerticalSync"=dword:00000001
+"AlternateVerticalSyncThreshold"=dword:00000000
+"Antialiasing"=dword:00000000
+"AspectRatioOverride"=dword:000000b1
+"DegradedTextures"=dword:00000000
+"EyeFinity"=dword:00000000
+"LNG_Language"=dword:00000001
+"ParticleEffectNumber"=dword:00000064
+"PhysicsSolverClamp"=dword:00000008
+"PhysicsSolverIters"=dword:00000005
+"PostEffects"=dword:00000002
+"RagdollNoCollisions"=dword:00000000
+"ScreenResolutionHeight"=dword:00000438
+"ScreenResolutionWidth"=dword:00000780
+"Shadows"=dword:00000002
+"VerticalSync"=dword:00000000
+
+[Software\\Ubisoft\\Prince of Persia - The Forgotten Sands\\1.0\\Launcher] 1795337281
+#time=1dd7a5e2e34a644
+"AspectRatioOverrideCHKB"=dword:00000001
+"DefaultSetting"=dword:00000000
+"LauncherVersion"=dword:00000004
+"Texture_lvl"=dword:00000001
+"VerticalSync_lvl"=dword:00000000
+"VisualQualityLvl"=dword:00000002
+
