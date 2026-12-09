@@ -41,6 +41,15 @@ body:
       required: true
 
   - type: input
+    id: game
+    attributes:
+      label: Your copy of the PC game
+      description: Where your copy of the game comes from. Only the official PC release is supported.
+      placeholder: "Retail DVD / Steam / Ubisoft Connect"
+    validations:
+      required: true
+
+  - type: input
     id: system
     attributes:
       label: System

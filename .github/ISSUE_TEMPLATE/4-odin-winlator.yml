@@ -8,6 +8,9 @@ body:
       value: |
         Thanks for reporting! The more detail (device, settings, what you saw), the easier it is to track down.
 
+        The app keeps no log file you can reach, so please fill in every field below, and add a screenshot or a short
+        video if you can.
+
   - type: textarea
     id: description
     attributes:
@@ -62,7 +65,16 @@ body:
       description: GPU driver, Quality, Frame rate - and whether you use a controller or the touch controls.
       placeholder: "GPU driver Auto, Quality High, touch controls"
     validations:
-      required: false
+      required: true
+
+  - type: input
+    id: game
+    attributes:
+      label: Your copy of the PC game
+      description: Where your copy of the game comes from. Only the official PC release is supported.
+      placeholder: "Retail DVD / Steam / Ubisoft Connect"
+    validations:
+      required: true
 
   - type: textarea
     id: extra
